@@ -2,24 +2,24 @@
 
 ## Materi Pembelajaran
 
-Control Statement merupakan perintah dalam Java yang digunakan untuk mengatur alur jalannya program berdasarkan kondisi tertentu. Dengan Control Statement, program dapat mengambil keputusan dan menjalankan perintah sesuai dengan kondisi yang terpenuhi.
+Control Statement merupakan perintah dalam Java yang digunakan untuk mengatur alur program berdasarkan kondisi tertentu. Dengan percabangan, program dapat menentukan perintah yang akan dijalankan sesuai dengan nilai atau input yang diberikan pengguna.
 
 Materi yang dipelajari:
-- **If-Else:** Menjalankan perintah berdasarkan kondisi benar atau salah.
+- **If:** Menjalankan perintah jika kondisi bernilai benar.
+- **If-Else:** Memilih perintah berdasarkan dua kemungkinan kondisi.
 - **Else If:** Memeriksa beberapa kondisi secara berurutan.
-- **Switch-Case:** Memilih satu dari beberapa pilihan berdasarkan nilai tertentu.
-- **Break:** Menghentikan proses pada case yang sedang dijalankan.
-- **Default:** Menjalankan perintah jika tidak ada case yang sesuai.
+- **Operator Perbandingan:** Membandingkan dua nilai, seperti `>`, `<`, dan `==`.
+- **Operator Modulus (`%`):** Menghitung sisa hasil pembagian.
 
 ## Live Coding
 
 | No. | Nama Program | Penjelasan |
 |---|---|---|
-| 1 | BilanganTerbesar.java | Membandingkan dua bilangan dan menentukan bilangan yang memiliki nilai lebih besar menggunakan `if-else`. |
-| 2 | Diskon.java | Menentukan besarnya diskon berdasarkan jumlah pembelian dengan menggunakan percabangan. |
-| 3 | GanjilGenap.java | Memeriksa suatu bilangan untuk menentukan apakah termasuk ganjil atau genap menggunakan operator modulus (`%`). |
-| 4 | NamaHari.java | Menampilkan nama hari berdasarkan angka yang dimasukkan menggunakan `switch-case`. |
+| 1 | BilanganTerbesar.java | Membandingkan dua bilangan menggunakan `if`, `else if`, dan `else` untuk menentukan bilangan terbesar. Program juga memeriksa apakah kedua bilangan memiliki nilai yang sama. |
+| 2 | Diskon.java | Menghitung potongan harga berdasarkan total pembelian. Program menggunakan `if-else if` untuk menentukan persentase diskon, kemudian menghitung total pembayaran setelah diskon. |
+| 3 | NamaHari.java | Menampilkan nama hari berdasarkan kode angka 0 sampai 6. Program menggunakan percabangan `if-else if` untuk mencocokkan kode dengan nama hari dan menampilkan pesan jika kode tidak valid. |
+| 4 | GanjilGenap.java | Menentukan apakah suatu bilangan termasuk ganjil atau genap menggunakan operator modulus (`%`). Jika sisa pembagian dengan 2 adalah 0, bilangan termasuk genap; jika tidak, termasuk ganjil. |
 
 ## Kesimpulan
 
-Melalui pertemuan ini, saya mempelajari cara menggunakan percabangan dalam Java untuk mengatur alur program. Setiap jenis Control Statement memiliki fungsi berbeda, tetapi sama-sama membantu program mengambil keputusan berdasarkan input dan kondisi yang diberikan.
+Melalui pertemuan ini, saya mempelajari penerapan Control Statement dalam Java, khususnya percabangan `if`, `if-else`, dan `else if`. Keempat program latihan membantu memahami cara membandingkan nilai, menentukan kondisi, menghitung diskon, serta mengolah input pengguna berdasarkan aturan tertentu.
